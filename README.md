@@ -51,7 +51,7 @@ As an MSS Security Engineer at Indusface, I validated **200+ vulnerabilities** a
 </tr>
 <tr>
 <td valign="top"><b>MSS Security<br>Engineer</b><br><sub>Indusface Pvt. Ltd.<br>Vadodara, India</sub><br><sub>Mar 2022 – Apr 2023</sub></td>
-<td><ul><li>Validated 200+ vulnerabilities across 120+ applications for 30+ enterprise clients with Burp Suite and proof-of-concept exploits</li><li>Reduced WAF false positives by ~90% by tuning ModSecurity and AppTrana policies</li><li>Investigated 20–30 security incidents a week using WAF alerts, HTTP/S traffic and application logs</li><li>Deployed virtual patches and custom rules to protect apps until permanent fixes were released</li><li>Automated authenticated and unauthenticated vulnerability scans with custom scripts</li><li>Explained risk and remediation to technical and business stakeholders</li></ul></td>
+<td><ul><li>Validated 200+ vulnerabilities across 120+ applications for 30+ enterprise clients with Burp Suite and proof-of-concept exploits</li><li>Reduced WAF false positives by ~90% by tuning ModSecurity and AppTrana policies</li><li>Investigated 20–30 security incidents a week using WAF alerts, HTTP/S traffic and application logs</li><li>Deployed virtual patches and custom rules to protect apps until permanent fixes were released</li><li>Automated authenticated and unauthenticated vulnerability scans by adapting existing scripts</li><li>Explained risk and remediation to technical and business stakeholders</li></ul></td>
 </tr>
 <tr>
 <td valign="top"><b>BreachPoint Intern</b><br><sub>Information Sharing &amp;<br>Analysis Center · Remote</sub><br><sub>Sep 2022 – Nov 2022</sub></td>
